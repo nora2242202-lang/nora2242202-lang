@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="Quiet%20Intelligence_%20Data%20Science%20Portfolio.png" width="100%" alt="Noor Ahmed - Quiet Intelligence">
+</p>
 # Hi, I'm Noor Ahmed 👋
 
 ### Data Science Student | University of Baghdad
